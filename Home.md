@@ -9,18 +9,18 @@ http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/mars1
 
 o	After installing Eclipse, and upon first launch, you be required to define a “Workspace.”  Create a new directory of your choosing and assign it as the Workspace.  All of the source code (edits and synched) will be placed here
 
-•	Download and install 32.bit Java Runtime Environment (version 1.7)
-http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase7-521261.html
+•	Download and install 32.bit Java Runtime Environment (version 1.8)
+http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
 
 You must click the radio button labeled “Accept License Agreement.”   Then choose to download the x86 windows installer: 
-Windows x86 Online	0.89 MB  	  jre-7u80-windows-i586-iftw.exe
+Windows x86 Online	0.7 MB  	jre-8u74-windows-i586-iftw.exe
 
 
 You may need to create a free Oracle account, or log in if you already have one.
 
-•	Ensure that JRE 1.7 is the active installed JRE in Eclipse.
-o	In Eclipse, go to Windows->Preferences.   Expand the “Java” item in the tree and then “Installed JREs.”  Toggle on only jre.1.7.xxx
-o	If jre1.7 or jre7 are not showing up in Eclipse, you may have to manually add the reference to it.  It should be in “C:\Program Files (x86)\Java” or similar.
+•	Ensure that JRE 1.8 is the active installed JRE in Eclipse.
+o	In Eclipse, go to Windows->Preferences.   Expand the “Java” item in the tree and then “Installed JREs.”  Toggle on only jre.1.8.xxx
+o	If jre1.8 or jre8 are not showing up in Eclipse, you may have to manually add the reference to it.  It should be in “C:\Program Files (x86)\Java” or similar.
 
 •	Create a GitHub account, if you do not already have one.  Once created, send Tad an email with your GitHub username and he will add you to the CalLite repository.
 https://github.com/join
