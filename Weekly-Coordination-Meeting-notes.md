@@ -1,0 +1,26 @@
+## Thursday 2/25/16
+
+Attending - Dan, James, Jun, Tad, Willy
+
+* Dan put together an overview of setup for the project and posted it to the project wiki.
+
+* Dan has also made initial changes to accommodate Java 8 and latest SwiXML library. Tad asked GTP to look at the current set of warnings being thrown (raw types, serialization, etc.) and advise if there are any straightforward actions they can direct LimnoTech in performing.
+
+* Tad is working on Jenkins continuous integration server, will have Dan, Jun, Tad and Willy on notifications.
+
+* GTP retrieved code, reviewed structure and layout. Next steps:
+
+  * work on identified areas needing error handling - validation, business, system - error handling is uneven/minimal - looking for an overarching framework, prototyping, demo within 2 weeks
+
+
+  * business units that can be reused - isolate into a service to improve maintenance, reusability, data protection. Focus is on service reusability - a few areas - parsing the inputs (tables), fileaction processing 
+
+
+  * functions that are too long - looking for opportunities to split up
+
+  * developers - identify boundaries of contracts between UI and back end. Q&A held on batch runs and boundary between back end and front end.
+
+* Discussion was also held on weekly tracking of progress, and importance of addressing code reliability, caution to not be boxed in by current framework.
+
+* Next meeting Thursday 3/3 to include brief project management overview.
+
