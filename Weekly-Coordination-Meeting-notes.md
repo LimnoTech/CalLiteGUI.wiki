@@ -7,7 +7,27 @@ Attending -
 
 ## Thursday 3/10/16
 
-Attending - Jeanna, Jun, Tad, Willy
+Attending - Jun, Tad, Willy
+
+_1. Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Tad noted reporting of CalLite model execution issues to DWR, and installation of Jenkins, though configuration is not complete.
+_2. Update on Task 2 - code review (Willy)._
+    *_Details of approach_ GTP is analyzing the structure of each GUI link table, analyzing how the link table data is being used, and meeting with users to get input on user experience and their most needed improvement. GTP is alos analyzing the current way of implementing dynamic control on CalLite GUI.
+
+•Findings to date, if any? ◦The current GUI link table introduces the most complexity on both user side and development side.
+◦Explore the possibility to create seed data tables to replace the linking table.
+◦The current way to implement the dynamic controls are dependent on java coding changes. 
+◦Explore the possibility to allow user to define the dynamic controls in a more flexible way.
+
+•Questions ◦Any feedback on the error handling framework?
+
+
+ 
+
+3. Feasibility of speeding up the review process a little?
+
+ 
+
+4. Monthly report format updated to break out review, refactor and rewrite subtasks (attached)
 
 ## Thursday 3/3/16
 
