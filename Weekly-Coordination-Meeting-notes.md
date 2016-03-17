@@ -9,7 +9,7 @@ Attending -
 
 Attending - Jun, Tad, Willy
 
-_*_Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Tad noted reporting of CalLite model execution issues to DWR, and installation of Jenkins, though configuration is not complete.
+*_Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Tad noted reporting of CalLite model execution issues to DWR, and installation of Jenkins, though configuration is not complete. Github branch URRR created, asked for all to provide GitHub IDs to be added as collaborators.
 
 *_Update on Task 2 - code review (Willy)._
 
@@ -19,11 +19,9 @@ _*_Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Tad noted reporting of 
 
 >_Questions._ GTP requested feedback on the proposed error handling framework. LimnoTech will review.
 
-3. Feasibility of speeding up the review process a little?
+*_Feasibility of speeding up the review process a little?_ After group discussion, consensus was that review process should not be accelerated, as original schedule is already tight.
 
- 
-
-4. Monthly report format updated to break out review, refactor and rewrite subtasks (attached)
+*_Monthly report format updated to break out review, refactor and rewrite subtasks._ Per Reclamation request.
 
 ## Thursday 3/3/16
 
