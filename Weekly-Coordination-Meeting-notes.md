@@ -13,17 +13,11 @@ _1. Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Tad noted reporting of
 
 _2. Update on Task 2 - code review (Willy)._
 
->_Details of approach_ GTP is analyzing the structure of each GUI link table, analyzing how the link table data is being used, and meeting with users to get input on user experience and their most needed improvement. GTP is alos analyzing the current way of implementing dynamic control on CalLite GUI.
+>_Details of approach_ GTP is analyzing the structure of each GUI link table, analyzing how the link table data is being used, and meeting with users to get input on user experience and their most needed improvement. GTP is also analyzing the current way of implementing dynamic control on CalLite GUI. Jun provided input on getting Reclamation input from Nancy Parker.
 
-•Findings to date, if any? ◦The current GUI link table introduces the most complexity on both user side and development side.
-◦Explore the possibility to create seed data tables to replace the linking table.
-◦The current way to implement the dynamic controls are dependent on java coding changes. 
-◦Explore the possibility to allow user to define the dynamic controls in a more flexible way.
+>)Findings to date._ The current GUI link table introduces the most complexity on both user side and development side, so GTP is exploring the possibility of creating seed data tables to replace the linking table. GTP also observed that the current way to implement the dynamic controls is dependent on java coding changes, so is exploring the possibility of allowing users to define dynamic controls in a more flexible way.
 
-•Questions ◦Any feedback on the error handling framework?
-
-
- 
+>_Questions._ GTP requested feedback on the proposed error handling framework. LimnoTech will review.
 
 3. Feasibility of speeding up the review process a little?
 
