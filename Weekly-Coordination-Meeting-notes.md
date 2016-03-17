@@ -15,7 +15,7 @@ Attending - Jun, Tad, Willy
 
 >_Details of approach_ GTP is analyzing the structure of each GUI link table, analyzing how the link table data is being used, and meeting with users to get input on user experience and their most needed improvement. GTP is also analyzing the current way of implementing dynamic control on CalLite GUI. Jun provided input on getting Reclamation input from Nancy Parker.
 
->Findings to date._ The current GUI link table introduces the most complexity on both user side and development side, so GTP is exploring the possibility of creating seed data tables to replace the linking table. GTP also observed that the current way to implement the dynamic controls is dependent on java coding changes, so is exploring the possibility of allowing users to define dynamic controls in a more flexible way.
+>_Findings to date._ The current GUI link table introduces the most complexity on both user side and development side, so GTP is exploring the possibility of creating seed data tables to replace the linking table. GTP also observed that the current way to implement the dynamic controls is dependent on java coding changes, so is exploring the possibility of allowing users to define dynamic controls in a more flexible way.
 
 >_Questions._ GTP requested feedback on the proposed error handling framework. LimnoTech will review.
 
