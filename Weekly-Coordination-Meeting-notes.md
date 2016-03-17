@@ -1,3 +1,6 @@
+**Call-in:** 734-821-3102, passcode 366#  
+**WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
+
 ## Thursday 3/17/16
 
 Attending - 
@@ -8,7 +11,17 @@ Attending - Jun, Tad, Willy
 
 ## Thursday 3/3/16
 
-Attending - James, Jun, Tad, Willy
+Attending - Jun, Tad, Willy
+
+**Agenda:**
+
+1. Review DRAFT project status briefing and review status summary. Please note that some content is illustrative.
+
+2. Update on Task 1 - updating java, Jenkins (Dan/Tad)
+
+3. Update on Task 2 - code review (Willy)
+
+ 
 
 ## Thursday 2/25/16
 
@@ -35,4 +48,3 @@ Attending - Dan, James, Jun, Tad, Willy
 * Discussion was also held on weekly tracking of progress, and importance of addressing code reliability, caution to not be boxed in by current framework.
 
 * Next meeting Thursday 3/3 to include brief project management overview.
-
