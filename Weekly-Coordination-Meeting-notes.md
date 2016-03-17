@@ -10,7 +10,9 @@ Attending -
 Attending - Jun, Tad, Willy
 
 _1. Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Tad noted reporting of CalLite model execution issues to DWR, and installation of Jenkins, though configuration is not complete.
+
 _2. Update on Task 2 - code review (Willy)._
+
     *_Details of approach_ GTP is analyzing the structure of each GUI link table, analyzing how the link table data is being used, and meeting with users to get input on user experience and their most needed improvement. GTP is alos analyzing the current way of implementing dynamic control on CalLite GUI.
 
 •Findings to date, if any? ◦The current GUI link table introduces the most complexity on both user side and development side.
