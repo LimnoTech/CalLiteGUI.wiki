@@ -9,9 +9,9 @@ Attending -
 
 Attending - Jun, Tad, Willy
 
-_1. Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Tad noted reporting of CalLite model execution issues to DWR, and installation of Jenkins, though configuration is not complete.
+_*_Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Tad noted reporting of CalLite model execution issues to DWR, and installation of Jenkins, though configuration is not complete.
 
-_2. Update on Task 2 - code review (Willy)._
+*_Update on Task 2 - code review (Willy)._
 
 >_Details of approach_ GTP is analyzing the structure of each GUI link table, analyzing how the link table data is being used, and meeting with users to get input on user experience and their most needed improvement. GTP is also analyzing the current way of implementing dynamic control on CalLite GUI. Jun provided input on getting Reclamation input from Nancy Parker.
 
