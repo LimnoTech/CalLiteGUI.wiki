@@ -13,15 +13,11 @@ Attending - Jun, Tad, Willy
 
 Attending - Jun, Tad, Willy
 
-1. Review DRAFT project status briefing and review status summary. Please note that some content is illustrative.  
-  
-Tad presented for discussion project and revise status templates. Jun thought they were acceptable, but requested we also provide a narrative summary each week of activities.
+_1. Review DRAFT project status briefing and review status summary. Please note that some content is illustrative. _Tad presented for discussion project and revise status templates. Jun thought they were acceptable, but requested we also provide a narrative summary each week of activities.
 
-2. Update on Task 1 - updating java, Jenkins (Dan/Tad)
+_2. Update on Task 1 - updating java, Jenkins (Dan/Tad)._ Tad noted that a new server has been set up and confirmed that once the continuous integration server was set up that Dan, Jun, Tad and Willy would receive notifications.
 
-3. Update on Task 2 - code review (Willy)
-
- 
+_3. Update on Task 2 - code review (Willy)._ GTP  reiterated the review strategy and initial findings, including need for an error-handling framework and identification of redundant code. Jun emphasized the need for a thorough review that was not constrained by "legacy" code and practices.
 
 ## Thursday 2/25/16
 
