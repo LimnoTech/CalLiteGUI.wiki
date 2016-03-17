@@ -1,3 +1,15 @@
+## Thursday 3/17/16
+
+Attending - 
+
+## Thursday 3/10/16
+
+Attending - Jun, Tad, Willy
+
+## Thursday 3/3/16
+
+Attending - James, Jun, Tad, Willy
+
 ## Thursday 2/25/16
 
 Attending - Dan, James, Jun, Tad, Willy
