@@ -5,9 +5,9 @@
 
 Attending - Jun, Tad, Willy
 
-*_Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Jenkins is status quo, DWR has provided fix (license file) for model execution which has been tested at LimnoTech and posted to GitHub.
+* _Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Jenkins is status quo, DWR has provided fix (license file) for model execution which has been tested at LimnoTech and posted to GitHub.
 
-*_Update on Task 2 - code review (Willy)._
+* _Update on Task 2 - code review (Willy)._
 
 >_Analyzing CalLite GUI project with code review tools._ GTP installed and applied Eclipse plugins for PMD, Findbugs and CheckStyle**(?)**. Call scheduled for Tuesday 3/22 to review and discuss findings, which includes suspected critical bugs and cut-and-paste snippets.
 
@@ -19,9 +19,9 @@ Attending - Jun, Tad, Willy
 
 Attending - Jun, Tad, Willy
 
-*_Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Tad noted reporting of CalLite model execution issues to DWR, and installation of Jenkins, though configuration is not complete. Github branch URRR created, asked for all to provide GitHub IDs to be added as collaborators.
+* _Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Tad noted reporting of CalLite model execution issues to DWR, and installation of Jenkins, though configuration is not complete. Github branch URRR created, asked for all to provide GitHub IDs to be added as collaborators.
 
-*_Update on Task 2 - code review (Willy)._
+* _Update on Task 2 - code review (Willy)._
 
 >_Details of approach_ GTP is analyzing the structure of each GUI link table, analyzing how the link table data is being used, and meeting with users to get input on user experience and their most needed improvement. GTP is also analyzing the current way of implementing dynamic control on CalLite GUI. Jun provided input on getting Reclamation input from Nancy Parker.
 
@@ -29,9 +29,9 @@ Attending - Jun, Tad, Willy
 
 >_Questions._ GTP requested feedback on the proposed error handling framework. LimnoTech will review.
 
-*_Feasibility of speeding up the review process a little?_ After group discussion, consensus was that review process should not be accelerated, as original schedule is already tight.
+* _Feasibility of speeding up the review process a little?_ After group discussion, consensus was that review process should not be accelerated, as original schedule is already tight.
 
-*_Monthly report format updated to break out review, refactor and rewrite subtasks._ Per Reclamation request.
+* _Monthly report format updated to break out review, refactor and rewrite subtasks._ Per Reclamation request.
 
 ## Thursday 3/3/16
 
