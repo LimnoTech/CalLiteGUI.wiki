@@ -3,7 +3,17 @@
 
 ## Thursday 3/17/16
 
-Attending - 
+Attending - Jun, Tad, Willy
+
+*_Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Jenkins is status quo, DWR has provided fix (license file) for model execution which has been tested at LimnoTech and posted to GitHub.
+
+*_Update on Task 2 - code review (Willy)._
+
+>_Analyzing CalLite GUI project with code review tools._ GTP installed and applied Eclipse plugins for PMD, Findbugs and CheckStyle**(?)**. Call scheduled for Tuesday 3/22 to review and discuss findings, which includes suspected critical bugs and cut-and-paste snippets.
+
+>_Underlying CalLite model._ The underlying CalLite model was not working for GTP; Java version incompatibility identified as one possible cause, LimnoTech to provide fix.
+
+>_New services._ GTP is analyzing the complexity of writing new services to read GUI link tables (possibly based on the Hibernate ORM Java persistence library) and to save GUIS scenarios.
 
 ## Thursday 3/10/16
 
