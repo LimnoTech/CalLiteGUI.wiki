@@ -50,3 +50,7 @@ https://desktop.github.com/
   * Remove JavaSE System Library 1.6 (or 1.7)
   * Finish
 
+* Additional plugins:
+  * PMD Source Code Analyzer - http://sourceforge.net/projects/pmd/files/pmd-eclipse/update-site/
+  * FindBugs static Java code analyzer - http://findbugs.cs.umd.edu/eclipse 
+  * CheckStyle - http://eclipse-cs.sourceforge.net/#!/
