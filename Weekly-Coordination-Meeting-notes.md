@@ -13,7 +13,7 @@ Attending - Jun, Tad, Willy
 >_Met with Tad to discuss how to use code review tool results from PMD, FindBugs and CheckStyle._ Tad will review style settings, cut-and-paste detections, and critical errors to provide input to GTP for review document.
 
 >_Met with USBR to get user input on CalLite._ USBR emphasized on importance of dynamic UI, starting a discussion of the use of a database for driving GUI behavior. Availability/capability of DWR/Reclamation staff to support alternate approaches (DB, XML, ...) for GUI configuration is an important consideration that might be addressed with Excel-like 
-editing of database.
+editing of database. [Additional notes ...](https://github.com/LimnoTech/CalLiteGUI/wiki/GTP-USBR-Notes)
 
 >_Requested all available specifications, design documents, and testing plan for consideration in code review summary document._
 
