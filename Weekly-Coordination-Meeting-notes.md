@@ -1,6 +1,24 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Friday 3/25/16
+
+Attending - Jun, Tad, Willy
+
+* _Update on Task 1 - updating Java, Jenkins (Dan/Tad)._ Jenkins is status quo due to power outage-related disruptions at LimnoTech, GTP has confirmed that DWR fix works after shifting to 32-bit Eclipse.
+
+
+* _Update on Task 2 - code review (Willy)._
+
+>_Met with Tad to discuss how to use code review tool results from PMD, FindBugs and CheckStyle._ Tad will review style settings, cut-and-paste detections, and critical errors to provide input to GTP for review document.
+
+>_Met with USBR to get user input on CalLite._ USBR emphasized on importance of dynamic UI, starting a discussion of the use of a database for driving GUI behavior. Availability/capability of DWR/Reclamation staff to support alternate approaches (DB, XML, ...) for GUI configuration is an important consideration that might be addressed with Excel-like 
+editing of database.
+
+>_Requested all available specifications, design documents, and testing plan for consideration in code review summary document._
+
+>_Began prototyping dynamic UI and table (grid) concepts using persistent tables._
+
 ## Thursday 3/17/16
 
 Attending - Jun, Tad, Willy
