@@ -1,6 +1,18 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Thursday 4/7/16
+
+Attending - James, Jeanna, Jun, Tad, Willy
+
+* _Project Coordination._ RMC Project Team presented hours to date and estimated completion for project, and agreed to review allocation of hours expended following discussion with Reclamation.
+
+* _ Update on Task 2 - code review._ Reclamation and Project Team agreed to schedule overview presentation of review for Thursday 4/14 and delivery on Friday 4/15. Project Team discussed format and arrangement of review findings, and Reclamation noted again the importance of considering all options in evaluation.
+
+## Thursday 3/31/16
+
+CALL CANCELLED
+
 ## Friday 3/25/16
 
 Attending - Jun, Tad, Willy
