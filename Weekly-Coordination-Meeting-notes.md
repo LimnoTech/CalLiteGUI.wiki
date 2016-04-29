@@ -3,7 +3,13 @@
 
 ## Thursday 4/28/16
 
-Attending: Apoorv, Jeanna, Jun, Nancy, Nazrul
+Attending: Apoorv, James, Jeanna, Jun, Nancy, Nazrul, Tad, Taraky, Willy
+
+* _Project Coordination_. A brief discussion was held to clarify contract expectations, during which Reclamation re-emphasized the flexibility of the contract scope to support different approaches for redesign, refactoring, rewriing and re-use. All agreed that additional hours were not required for Touchpoints and other RMC team members to investigate options.
+
+* _Update on Task 2_. Apoorv walked through parts of detailed requirements documents to bring project participants up to speed on what the highest level of specificity would look like for describing required functionality. This level of specificity would greatly reduce uncertainty in estimation of hours required for implementation. Tad clarified that the requirements document would NOT include descriptions of GUI functionality implemented by model developers, but WOULD include descriptions of functionality needed to support model developers' use of the program to realize customized CalLite GUIs. Willy then presented initial thoughts on program architecture and ensuing discussion established that Reclamation and DWR do not expect additional (different) requirements to be added to support planned model developer enhancements to the GUI.
+
+* _Assignments_. As an exercise, Tad will draft requirements text for dynamic controls based on the current code, and share this with the overall group for comment. The RMC Project Team will meet internally to assess contract status in advance of the monthly Project Coordination call scheduled for 5/5/16 and share any outstanding questions with James, who can evaluate if any warrant consideration by his contracting colleagues.
 
 ## Thursday 4/21/16
 
