@@ -1,6 +1,18 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Thursday 4/28/16
+
+Attending: Apoorv, Jeanna, Jun, Nancy, Nazrul
+
+## Thursday 4/21/16
+
+No call - no activities while Reclamation and DWR are reviewing recommendations.
+
+## Thursday 4/14/16
+
+No call - face-to-face meeting presenting review results at Reclamation.
+
 ## Thursday 4/7/16
 
 Attending - James, Jeanna, Jun, Tad, Willy
