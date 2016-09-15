@@ -1,6 +1,34 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Wednesday 9/7/16
+
+Attending: Holly (?) Jun, Tad, Taraky, Willy
+
+* _Project Coordination_. Tad advised Jun that with the refactor/rewrite activity ending, the RMC project team would like to suggest an updated schedule for deliverables and payment that also calls out when Reclmation/DWR input would likely be needed. The updated schedules will be prepared before the next coordination call so that they can be discussed on the call.
+
+* _Testing Plan_. The plan is being prepared and will be submitted to Reclamation next week for review and comment.
+
+## Thursday 9/1/16
+
+Attending: Holly, Jun, Nazrul, Tad, Taraky, Willy
+
+* _RMA Comments_. GTP will respond to RMA comments on design documents, though willy noted that it would not be feasible to act on design pattern suggestions.
+
+* _Testing Plan_. Reclamation and DWR provided input on testing plan coverage, and agreed that the initial approach covering defects, features, and enhancements would work. Holly will work on fleshing out the plan along the lines suggested by RMA. GTP will make the current version available to Holly for her testing.
+
+## Thursday 8/25/16
+
+Attending: Holly, Jun, Tad, Taraky, Willy
+
+* _Testing_. Holly, Tad and Willy agreed that coverage should be based on lists of issues (defects and enhancements), and the specification documents. We will seek input from DWR and Reclamation on the plan.
+
+* _Rewrite Status_. Willy noted that rewrite/refactoring is mostly done and ready for testing; code will be posted to GitHub.
+
+## MAY - AUGUST
+
+Coordination was turned over to GTP during this period, and weekly coordination calls were not regularly held. Documentation of specifications and design decisions capture the output of GTP-led meetings during this period.
+
 ## Thursday 4/28/16
 
 Attending: Apoorv, James, Jeanna, Jun, Nancy, Nazrul, Tad, Taraky, Willy
