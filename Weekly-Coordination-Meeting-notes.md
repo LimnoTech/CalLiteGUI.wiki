@@ -19,7 +19,7 @@ Attending: Holly, Jun, Tad, Taraky, Willy
 
 ## Thursday 9/15/16
 
-Attending: Holly (?) Jun, Tad, Taraky, Willy
+Attending: Holly, Jun, Tad, Taraky, Willy
 
 * _Status Update_. Monthly status update was presented. Labor usage is a little ahead of completion percentage, but may not yet account for Task 3 defect fixes and enhancements addressed in Task 2. Regardless, resources will be sufficient for project completion.
 
