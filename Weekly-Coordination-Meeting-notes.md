@@ -1,6 +1,34 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Thursday 9/29/16
+
+Attending: Apoorv, Holly, Tad, Taraky, Willy
+
+*_Testing update_. Holly reported that the first round of testing is done, and the process worked well with addressing showstopper issues on the fly during testing. Next version will be posted by beginning of next week; WSIDI generation question (WSIDI only seems to run one iteration) to be taken to Reclamation and DWR by Taraky for clarification, will not be fixed in this release.
+
+* _Specifications for Tasks 3-5_. Willy noted the importance of maintaining consistency with the refined object-oriented design. Tad reviewed what's described in the existing documents, and Taraky agreed to have mockups/demos for the new specs by 10/13/16.
+
+## Wednesday 9/22/16
+
+Attending: Holly, Jun, Tad, Taraky, Willy
+
+* _Testing_. Testing is moving along well, some adjustments being made to accommodate more detailed implementation of testing. Willy was comfortable with having the last tests done early next week.
+
+* _Tasks 3-5 Specifications_. Tad suggested that the existing specifications be reviewed at the next call (9/29) and that draft specifications be developed by mid-October.
+
+## Thursday 9/15/16
+
+Attending: Holly (?) Jun, Tad, Taraky, Willy
+
+* _Status Update_. Monthly status update was presented. Labor usage is a little ahead of completion percentage, but may not yet account for Task 3 defect fixes and enhancements addressed in Task 2. Regardless, resources will be sufficient for project completion.
+
+* _Schedule Updates_. Tad presented updated schedules for deliverables and invoicing. After discussion, the suggested schedules were accepted with one adjustment for earlier initial invoicing of Task 2.
+
+* _Schedule For Reclamation/DWR Input_. Tad presented recommended dates for necessary input, including review of test plans (ASARP), specifications (mid-October), and acceptance testing (late October)
+
+* _Responses to RMA Comments. GTP will provide responses to RMA by the end of the month.
+
 ## Wednesday 9/7/16
 
 Attending: Holly (?) Jun, Tad, Taraky, Willy
