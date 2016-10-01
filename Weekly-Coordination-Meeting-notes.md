@@ -5,7 +5,7 @@
 
 Attending: Apoorv, Holly, Tad, Taraky, Willy
 
-*_Testing update_. Holly reported that the first round of testing is done, and the process worked well with addressing showstopper issues on the fly during testing. Next version will be posted by beginning of next week; WSIDI generation question (WSIDI only seems to run one iteration) to be taken to Reclamation and DWR by Taraky for clarification, will not be fixed in this release.
+* _Testing update_. Holly reported that the first round of testing is done, and the process worked well with addressing showstopper issues on the fly during testing. Next version will be posted by beginning of next week; WSIDI generation question (WSIDI only seems to run one iteration) to be taken to Reclamation and DWR by Taraky for clarification, will not be fixed in this release.
 
 * _Specifications for Tasks 3-5_. Willy noted the importance of maintaining consistency with the refined object-oriented design. Tad reviewed what's described in the existing documents, and Taraky agreed to have mockups/demos for the new specs by 10/13/16.
 
