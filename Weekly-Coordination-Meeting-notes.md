@@ -1,6 +1,16 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Thursday 10/6/16
+
+Attending: Holly, Jeanna, Jun, Tad, Taraky, Willy
+
+* _Project management_. Tad started off by noting that the project status update would be delayed until the next meeting, at which time hours through September should be available from all. 
+
+* _Testing update_. Holly and Willy reported that the second round of testing is well under way and basically complete. There are some small issues remaining to be addressed that GTP should address by mid next-week; one issue of larger concern is problems with javaheclib.dll and its contribution to inconsistent operations on different testing machines. This may be related to Java and Windows version and 32-bit v. 64-bit; GTP is investigating. Taraky indicated that he was wavailable for testing under Windows 10, so we will use him as part of the process.
+
+* _Specifications for Tasks 3-5_. Taraky will check with Nazrul and e-mail an update by COB Friday 10/7. 
+
 ## Thursday 9/29/16
 
 Attending: Apoorv, Holly, Tad, Taraky, Willy
