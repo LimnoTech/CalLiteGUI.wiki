@@ -1,6 +1,16 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Thursday 10/20/16 - MEETING CANCELLED
+
+## Thursday 10/13/16
+
+Attending: Holly, Jun, Tad, Taraky, Willy
+
+* _Testing update_. Holly and Willy reported that the second round of testing is complete and that they are comfortable sending on the current version. Attention will be paid inthe transmittal to explaining the open issues in the testing document, which include pre-existing issues, suggested enhancements, and unclear items. Taraky noted that DWR is heavily booked in the upcoming week, so 10/28 is a better date to expect comments.
+
+* _Specifications for Tasks 3-5_. Taraky indicated that the week of 10/24 is more feasible for getting initial requirements back to the Team.
+
 ## Thursday 10/6/16
 
 Attending: Holly, Jeanna, Jun, Tad, Taraky, Willy
