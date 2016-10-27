@@ -1,7 +1,17 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
-## Thursday 10/20/16 - MEETING CANCELLED
+## Thursday 10/27/16
+
+Attending: Jun, Tad, Taraky
+
+* _Testing update_. Taraky will wrap up his review of the testing report and give to to Nazrul today; delivery of consolidated comments is anticipated in the next few days. Tad will set up a meeting if necessary to review and dive in to the comments.
+
+* _Specifications for Tasks 3-5_. Taraky will be able to work on these starting next week. Tad and Taraky will communicate to coordinate a meeting next week to look at DWR/Reclamatin specifications for new features and identify any areas that could benefit from redirection or improvements.
+
+* _Code availability_. Tad will reach out to Willy to identify appropriate timing for providing code access to RMA (for QC) and LimnoTech (for development).
+
+ ## Thursday 10/20/16 - MEETING CANCELLED
 
 ## Thursday 10/13/16
 
