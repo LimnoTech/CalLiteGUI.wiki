@@ -1,13 +1,21 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Friday 11/4/16
+
+Attending: Jeanna, Jun, Tad, Taraky, Willy
+
+* _Testing update_. Testing results and comments from Reclamation and DWR have been provided; GTP will review and follow up with Taraky as needed for clarification.
+
+* _Specifications for Tasks 3-5 and schedule implications_. LimnoTech brought up the concern that DWR and Reclamation might not be able to provide specifications in time for the project team to complete the remaining tasks by January 31, 2017, and suggested that an additional extension might be in order. Tad will talk with Taraky next week about the first round of specifications and provide Jun with a specific recommendation.
+
 ## Thursday 10/27/16
 
 Attending: Jun, Tad, Taraky
 
 * _Testing update_. Taraky will wrap up his review of the testing report and give to to Nazrul today; delivery of consolidated comments is anticipated in the next few days. Tad will set up a meeting if necessary to review and dive in to the comments.
 
-* _Specifications for Tasks 3-5_. Taraky will be able to work on these starting next week. Tad and Taraky will communicate to coordinate a meeting next week to look at DWR/Reclamatin specifications for new features and identify any areas that could benefit from redirection or improvements.
+* _Specifications for Tasks 3-5_. Taraky will be able to work on these starting next week. Tad and Taraky will communicate to coordinate a meeting next week to look at DWR/Reclamation specifications for new features and identify any areas that could benefit from redirection or improvements.
 
 * _Code availability_. Tad will reach out to Willy to identify appropriate timing for providing code access to RMA (for QC) and LimnoTech (for development).
 
