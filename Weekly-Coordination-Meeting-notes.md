@@ -7,11 +7,10 @@ Attending: Jun, Tad, Taraky
 
 * _DWR module development schedule_. Taraky confirmed that DWR is committed to completing WRESL code changes by January 31, 2017. Tad and Taraky agreed that LimnoTech would be able to proceed on addressing Task 3 (legacy issues) and Task 5 (new features, e.g. Power Module) immediately.
 
-* _No-cost extension_. Tad noted that Reclamation had approved a second no-cost extension for the project. At Jobaid's suggestion, the completion date was extended to April 30, 2017. Jun brought up the importance of coordinating DWR model development with GUI development.
+* _WMA GUI Review Call_. Taraky and Tad agreed to schedul a call for Monday 12/12 to review Task 4 WMA GUI elements already in the GUI.xml file.
 
-* _CalLite WMA status_. Tad and Taraky discussed the status of the additional CalLite WMA components and agreed to schedule a meeting for review of the WMA GUI needs.
+* _Miscellaneous_. Tad and Taraky discussed logistics for DWR access to latest code base and coordination of branches to avoid unwanted synchronization issues.
 
-* _Power Module and WSI-DI generation needs_. No progress reported.
 ## Thursday 12/1/16
 
 Attending: Jun, Tad, Taraky
