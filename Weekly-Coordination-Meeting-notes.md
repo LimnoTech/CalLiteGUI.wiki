@@ -43,7 +43,7 @@ Attending: Jun, Tad, Taraky, Willy
 
 * _GTP Responses to Reclamation/DWR Comments_. Willy noted what items had been addressed and requested clarification on two items in order to complete Task 2.
 
-*_Power Module and WSI-DI generation_. Tad and Taraky discussed timing and details for implementation of new functionality to handle the added power module outputs, and Taraky provided additional detail on how WSI-DI generation was not working.
+* _Power Module and WSI-DI generation_. Tad and Taraky discussed timing and details for implementation of new functionality to handle the added power module outputs, and Taraky provided additional detail on how WSI-DI generation was not working.
 
 ## Friday 11/4/16
 
