@@ -1,6 +1,37 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+
+## Friday 11/4/16
+
+Attending: Jeanna, Jun, Tad, Taraky, Willy
+
+* _Testing update_. Testing results and comments from Reclamation and DWR have been provided; GTP will review and follow up with Taraky as needed for clarification.
+
+* _Specifications for Tasks 3-5 and schedule implications_. LimnoTech brought up the concern that DWR and Reclamation might not be able to provide specifications in time for the project team to complete the remaining tasks by January 31, 2017, and suggested that an additional extension might be in order. Tad will talk with Taraky next week about the first round of specifications and provide Jun with a specific recommendation.
+
+## Thursday 11/24/16 - No meeting - Thanksgiving!
+
+## Thursday 11/17/16
+
+Attending: Holly, Jun, Tad, Taraky, Willy
+
+* _Task 2 Deliverable_. Willy and Holly confirmed that the Task 2 Deliverable is finalized, and requested final acceptance testing - to be done by Taraky.
+
+* _No-cost Extension_. Per Jun's request the previous week, Tad presented a recommendation to extend thr project by two months to end February 28, 2017. Jun will take up with contracting.
+
+* _Tasks 3-5_. Taraky presented additional information about power module and new Facilities choices for consideration in code review and development for the next internal phase.
+
+## Thursday 11/10/16
+
+Attending: Jun, Tad, Taraky, Willy
+
+* _No-cost extension_. Tad reported on conversations with DWR about anticipated schedule for additional Water Management Actions, and recommended strongly that a no-cost extension be requested. Jun asked for input on necessary duration, Tad will advise after further review. 
+
+* _GTP Responses to Reclamation/DWR Comments_. Willy noted what items had been addressed and requested clarification on two items in order to complete Task 2.
+
+*_Power Module and WSI-DI generation_. Tad and Taraky discussed timing and details for implementation of new functionality to handle the added power module outputs, and Taraky provided additional detail on how WSI-DI generation was not working.
+
 ## Friday 11/4/16
 
 Attending: Jeanna, Jun, Tad, Taraky, Willy
