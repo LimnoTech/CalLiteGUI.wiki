@@ -1,14 +1,28 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Thursday 12/8/16
 
-## Friday 11/4/16
+Attending: Jun, Tad, Taraky
 
-Attending: Jeanna, Jun, Tad, Taraky, Willy
+* _DWR module development schedule_. Taraky confirmed that DWR is committed to completing WRESL code changes by January 31, 2017. Tad and Taraky agreed that LimnoTech would be able to proceed on addressing Task 3 (legacy issues) and Task 5 (new features, e.g. Power Module) immediately.
 
-* _Testing update_. Testing results and comments from Reclamation and DWR have been provided; GTP will review and follow up with Taraky as needed for clarification.
+* _No-cost extension_. Tad noted that Reclamation had approved a second no-cost extension for the project. At Jobaid's suggestion, the completion date was extended to April 30, 2017. Jun brought up the importance of coordinating DWR model development with GUI development.
 
-* _Specifications for Tasks 3-5 and schedule implications_. LimnoTech brought up the concern that DWR and Reclamation might not be able to provide specifications in time for the project team to complete the remaining tasks by January 31, 2017, and suggested that an additional extension might be in order. Tad will talk with Taraky next week about the first round of specifications and provide Jun with a specific recommendation.
+* _CalLite WMA status_. Tad and Taraky discussed the status of the additional CalLite WMA components and agreed to schedule a meeting for review of the WMA GUI needs.
+
+* _Power Module and WSI-DI generation needs_. No progress reported.
+## Thursday 12/1/16
+
+Attending: Jun, Tad, Taraky
+
+* _Task 2 deliverable_. Taraky confirmed acceptance of the Task 2 deliverable, agreeing that all non-legacy concerns had been addressed.
+
+* _No-cost extension_. Tad noted that Reclamation had approved a second no-cost extension for the project. At Jobaid's suggestion, the completion date was extended to April 30, 2017. Jun brought up the importance of coordinating DWR model development with GUI development.
+
+* _CalLite WMA status_. Tad and Taraky discussed the status of the additional CalLite WMA components and agreed to schedule a meeting for review of the WMA GUI needs.
+
+* _Power Module and WSI-DI generation needs_. No progress reported.
 
 ## Thursday 11/24/16 - No meeting - Thanksgiving!
 
