@@ -1,6 +1,18 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Thursday 12/15/16
+
+Attending: Dan, Tad
+
+* _Coding plan_. Tad and Dan discussed short-term assignments, including consideration of how to best integrate sliders into the GUI and review of code for familiarization.
+
+## Monday 12/12/16 - Supplemental WMA GUI Review Call
+
+Attending: Nancy, Tad, Taraky
+
+Taraky presented and discussed the pre-existing GUI designs for the new CalLite WMA modules. There was an extensive discussion of the utility of, and then the specifications for, slider controls in the GUI, which Tad will investigate. Nancy, Tad and Taraky also reviewed development activity plans, and confirmed that LimnoTech will start working on Task 3 (legacy issues) and Task 5 (new features - power module) immediately, with the expectation of delivering usable (not fully tested) code to DWR in early January. Taraky will be the lead contact at DWR for all matters.
+
 ## Thursday 12/8/16
 
 Attending: Jun, Tad, Taraky
