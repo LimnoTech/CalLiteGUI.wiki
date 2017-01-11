@@ -27,13 +27,15 @@ Attending: Jun, Nancy, Nazrul, Tad, Taraky, Willy
 
 7. _WSI-DI execution_. There was a brief discussion of the current issues with running in WSI-DI mode. LimnoTech and DWR believe that there is a path forward based on adding code to save the current scenario prior to running WSI-DI, but _DWR will continue to review the development details for the WSI-DI code and share any findings with LimnoTech._
 
+8. _Schedule notes_. All agreed to moving the weekly coordination meeting to 9:30 AM PT Wednesday to take advantage of potential synergies with biweekly CalLite model developers' meeting. Tad indicated his expectation that Tasks 3 and 5 will be coded by the end of January. 
+
 ## Tuesday 1/3/17
 
 Attending: Dan, Jeanna, Jun, Nancy, Tad
 
 * _Hot issues_. Nancy and Jun noted that there were some particular issues of concern with documentation and features. Tad agreed to set up a call for Monday 1/9/17 to review these issues.
 
-* _Testing and delivery schedule_. Tad suggested that Task 3 and Task 4 issues would be addressed by the end of January and testing and Task 6 development could start in February.
+* _Testing and delivery schedule_. Tad suggested that Task 3 and Task 5 issues would be addressed by the end of January and testing and Task 4 development could start in February.
 
 * _Other_. Tad suggested moving weekly coordination meeting to Wednesday morning to be adjacent to model developers' meeting.
 
