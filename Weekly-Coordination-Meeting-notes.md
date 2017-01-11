@@ -5,9 +5,9 @@
 
 Attending: Jun, Nancy, Nazrul, Tad, Taraky, Willy
 
-Purpose of meeting: Review and discuss current DWR and Reclamation documentation and feature/issue concerns.
+**Purpose of meeting**: Review and discuss current DWR and Reclamation documentation and feature/issue concerns.
 
-1. _Special handling for default scenario_. Reclamation and DWR emphasized the importance of never allowing overwriting of the DEFAULT.CLS file. Tad will draft a workflow/specification for review that considers:
+1. _Special handling for default scenario_. Reclamation and DWR emphasized the importance of never allowing overwriting of the DEFAULT.CLS file. _Tad will draft a workflow/specification for review_ that considers:
 
  - Treating "Save" of Default.CLS as "Save as", providing appropriate messaging
 
@@ -15,13 +15,13 @@ Purpose of meeting: Review and discuss current DWR and Reclamation documentation
 
  - Make DEFAULT.CLS read-only
 
-2. _Icon for executable_.
+2. _Icon for executable_. DWR and Reclamation asked for the file that starts the GUI (.jar, .bat, .exe) to be easy to identify and to have a CalLite icon associated with it. There should only be one GUI jar/exe/bat file in the root GUI directory in order to avoid confusion, and attention should be paid to the semantics of the name - e.g. "CalLiteGUI" or "RunCalLiteGUI" - and to proper operation in a network install. _DWR will provide the current CalLite icon (.ico) file, and will also look into previous packaging of the deliverable to help evaluate the need for using a .exe file_.
 
-3. _Documentation_.
+3. _Documentation_. Reclamation and DWR expressed a concern that documentation was not complete for the Task 2 deliverable. Willy explained that the documentation consists of a high-level design document combined with in-line comments that are turned into a set of browsable javadoc pages. Access to the javadoc pages had not been clearly explained, so DWR and Reclamation had not been able to review to their satisfaction. Willy will provide all with a copy of the javadoc pages for Jun and (possibly) RMA to review and establish suitability.
+ 
+4. _Status of Task 3 and DWR Review issues_. Tad and Willy confirmed the receipt of DWR's late October comments and Nancy's November comments, and explained that Touchpoints had worked to address comments which were related to the redesign, leaving some of the issues for LimnoTech to address as existing Task 3 issues. Tad also confirmed that DWR and Reclamation's comments were being considered in the current (Task 3/4) effort in January. 
 
-4. _Status of Task 3 and DWR Review issues_.
-
-5. _Maximization of window_.
+5. _Maximization of window_. There was an extended discussion of the newly added (Task 2) capability for resizing the GUI window. Tad agreed with Reclmation and DWR that the current implementation could provide unaesthetic results. This was follwed by an extended discussion of the need to mainta
 
 6. _Splash screen_.
 
