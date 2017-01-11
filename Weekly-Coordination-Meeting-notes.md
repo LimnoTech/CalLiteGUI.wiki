@@ -1,6 +1,43 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Monday 1/9/17: Technical and Documentation Discussion
+
+Attending: Jun, Nancy, Nazrul, Tad, Taraky, Willy
+
+Purpose of meeting: Review and discuss current DWR and Reclamation documentation and feature/issue concerns.
+
+1. _Special handling for default scenario_. Reclamation and DWR emphasized the importance of never allowing overwriting of the DEFAULT.CLS file. Tad will draft a workflow/specification for review that considers:
+
+ - Treating "Save" of Default.CLS as "Save as", providing appropriate messaging
+
+ - Adding a "Reset to Default" button to run settings screen (with confirmation dialog)
+
+ - Make DEFAULT.CLS read-only
+
+2. _Icon for executable_.
+
+3. _Documentation_.
+
+4. _Status of Task 3 and DWR Review issues_.
+
+5. _Maximization of window_.
+
+6. _Splash screen_.
+
+7. _WSI-DI execution_
+
+## Tuesday 1/3/17
+
+Attending: Dan, Jeanna, Jun, Nancy, Tad
+
+* _Hot issues_. Nancy and Jun noted that there were some particular issues of concern with documentation and features. Tad agreed to set up a call for Monday 1/9/17 to review these issues.
+
+* _Testing and delivery schedule_. Tad suggested that Task 3 and Task 4 issues would be addressed by the end of January and testing and Task 6 development could start in February.
+
+* _Other_. Tad suggested moving weekly coordination meeting to Wednesday morning to be adjacent to model developers' meeting.
+
+
 ## Thursday 12/15/16
 
 Attending: Dan, Tad
