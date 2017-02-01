@@ -1,6 +1,32 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Wednesday 1/25/17
+
+Attending: Jun, Taraky, Tad
+
+* _Resizing_. Tad presented some alternatives for handling larger-sized windows for the GUI.
+
+* _Testing and delivery schedule_. Tad noted a schedule adjustment, with internal testing starting the week of 2/6 in stead of 1/31. 
+
+* _Documentation_. Tad noted that some diagramming tools are available to make diagrams easier, though initial results shown are too complex. Jun indicated that he would provide full feedback on documentation.
+
+## Wednesday 1/18/17
+
+Attending: Jun, Taraky, Tad
+
+* _Resizing_. Tad presented some initial alternatives for handling larger-sized windows for the GUI, and suggested workflow for special handling of DEFAULT.CLS file.
+
+* _GitHub_. Tad noted that he would rename the San Luis branch to develop to follow standard practice.
+
+
+## Wednesday 1/11/17
+
+Attending: Taraky, Tad
+
+Tad and Taraky discussed how to work together on code.
+
+
 ## Monday 1/9/17: Technical and Documentation Discussion
 
 Attending: Jun, Nancy, Nazrul, Tad, Taraky, Willy
