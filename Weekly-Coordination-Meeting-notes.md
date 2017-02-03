@@ -1,6 +1,14 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Wednesday 2/1/17
+
+Attending: Jun, Nancy, Taraky, Tad, Willy
+
+* _Documentation_. Jun requested additional work on documentation. Willy agreed to look into additional javadoc, implementation of Doxygen, and development of relational and activity diagrams. A training workshop was also discussed to deliver a big-picture view of the code.
+
+* _Resizing_. Tad presented some additional examples for handling larger-sized windows in the GUI. The examples, which used GridBagConstraints.ipadx and .ipady, showed how different dashboards provided different results using an automated adjustment of ipadx/ipady values. 
+
 ## Wednesday 1/25/17
 
 Attending: Jun, Taraky, Tad
