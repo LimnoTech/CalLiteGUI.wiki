@@ -1,6 +1,25 @@
 **Call-in:** 734-821-3102, passcode 366#  
 **WebEx:** https://limno.webex.com/limno/j.php?MTID=mcd741108c19f7a669d2347300a438b38, password "Phase3"
 
+## Wednesday 2/15/17
+
+Attending: Jun, Tad, Taraky, Willy
+
+* _Documentation_. Additional documentation was received, DWR and Reclamation to provide comments later.
+
+* _Code development_. Tad noted that Task 3/4/5 code is being delivered for internal testing.
+
+
+## Wednesday 2/8/17
+
+Attending: Jun, Taraky, Tad, Willy
+
+* _Documentation_. Willy and Mohan are working on requested documentation updates.
+
+* _Resizing_. Tad reported on discussions of Swing resizing with Nicky, and will implement some tests for discussion with Nicky.
+
+* _Code development_. Tad is preparing to turn over code for next round of testing.
+
 ## Wednesday 2/1/17
 
 Attending: Jun, Nancy, Taraky, Tad, Willy
