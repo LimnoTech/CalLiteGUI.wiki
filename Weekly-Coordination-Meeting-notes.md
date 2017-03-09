@@ -10,6 +10,33 @@ Attending: Jun, Tad, Taraky, Willy
 * _Code development_. Tad noted that Task 3/4/5 code is being delivered for internal testing.
 
 
+## Thursday 3/2/17
+
+Attending: Holly, Jun, Tad, Taraky
+
+* _Testing_. Holly has completed initial testing on Task 3-5 code changes, which LimnoTech will review. This does not include WMA updates and other new functionality from DWR.
+
+* _DWR Contributions_. Taraky will provide WMA and Power Module updates to LimnoTech for inclusion in testing; Tad needs to provide guidance on how to push committed changes. Taraky will also coordinate DWR input on GUI modification uses cases.
+
+*_Code Structure Workshop_. Jun, Tad and Taraky agreed that this workshop would need to take place after CWEMF. The workshop will be led by Willy and provide modelers with a level of insight into code sufficient to allow them to comfortably make code changes if needed to implement certain GUI modifications that are beyond XML/GUI_Links changes.
+
+*_Other Documentation Updates_. Jun reiterated the importance of UML diagrams to documenting relationships between components and classes. Tad agreed that sufficient documentation of class interdependencies would be provided in the final deliverable.
+
+*_Invoicing Remaining Work_. Tad requested permission to invoice in part (50% of Tasks 3, 4, and 5) to cover work already done. Jun indicated that Reclamation was OK with this, but would also like DWR's concurrence, which Taraky would look for.
+
+*_Next Call_. Tad suggested 1 PM PT/4 PM ET Thursday 3/9.
+
+## Thursday 2/23/17
+
+Attending: Holly, Jun, Tad, Taraky, Willy
+
+*_Testing_. Holly noted that she had begun testing.
+
+*_DWR Updates_. Taraky provided information on intended DWR Power Module implementation, and agreed to start working on implementation as a standalone batch file that could be worked in to GUI.
+
+* _Documentation_. An extended discussion was held establishing the importance of a code structure workshop where Touchpoints and LimnoTech would explain the structure of the final product in terms that make it possible for model developers, or independent GUI developers, to understand the basic structure and identify where code changes would need to be made to realize new capabilities. Reclamation and DWR agreed that it would be reasonable for them to provide example use cases so that the workshop could focus on "real" needs. Jun noted that the class diagrams in the current documentation could use enhancement. Initial target is to hold workshop the week of 2/27.
+
+
 ## Wednesday 2/8/17
 
 Attending: Jun, Taraky, Tad, Willy
